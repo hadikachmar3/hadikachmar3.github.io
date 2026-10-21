@@ -1,0 +1,1 @@
+import{t as e}from"./apiClient-r78v13-F.js";async function t(){return(await e.request({path:`/menu/categories`})).data}async function n(){return(await e.request({path:`/menu/dishes`})).data}async function r(t){return(await e.request({path:`/menu/dishes/${t}`})).data}var i={getCategories:t,getDishes:n,getDishById:r};export{i as t};

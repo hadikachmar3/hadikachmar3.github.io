@@ -1,0 +1,1 @@
+import{r as e,t}from"./apiClient-C44QuZFD.js";var n={getHelpHub(){return t.get(e.support.hub)},createSupportRequest(n){return t.post(e.support.createRequest,{body:n})}},r={createSupportRequest:n.createSupportRequest,getHelpHub:n.getHelpHub};export{r as t};

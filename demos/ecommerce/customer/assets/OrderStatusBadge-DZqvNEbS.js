@@ -1,0 +1,1 @@
+import{O as e,v as t}from"./index-BwQa6ol7.js";import{n,r}from"./orderPresentation-BGFAyCk7.js";var i=e();function a({status:e}){return(0,i.jsx)(`span`,{className:t(`inline-flex rounded-full border px-3 py-1 text-xs font-medium tracking-wide uppercase`,n(e)),children:r(e)})}export{a as t};

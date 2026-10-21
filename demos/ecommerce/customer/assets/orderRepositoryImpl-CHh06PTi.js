@@ -1,0 +1,1 @@
+import{r as e,t}from"./apiClient-C44QuZFD.js";var n={getOrders(){return t.get(e.orders.list)},getOrderById(n){return t.get(e.orders.details,{query:{orderId:n}})},getOrderTracking(n){return t.get(e.orders.tracking,{query:{orderId:n}})}},r={getOrders:n.getOrders,getOrderById:n.getOrderById,getOrderTracking:n.getOrderTracking};export{r as t};

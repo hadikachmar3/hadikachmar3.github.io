@@ -1,0 +1,1 @@
+import{t as e}from"./apiClient-r78v13-F.js";async function t(){return(await e.request({path:`/reservations`})).data}async function n(t){return(await e.request({path:`/reservations/${t}`})).data}async function r(t){return(await e.request({path:`/reservations`,method:`POST`,body:t})).data}var i={getReservations:t,getReservationById:n,createReservation:r};export{i as t};

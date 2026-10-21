@@ -1,0 +1,1 @@
+import{r as e,t}from"./apiClient-C44QuZFD.js";var n={getCategories(n){return t.get(e.categories.list,{query:n})},getCategoryBySlug(n){return t.get(e.categories.details,{query:{slug:n}})}},r={getCategoryBySlug:n.getCategoryBySlug,getCategories:n.getCategories};export{r as t};

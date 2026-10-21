@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="DineWise logo">
+  <defs>
+    <linearGradient id="dw" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#248540"/>
+      <stop offset=".58" stop-color="#1B6B32"/>
+      <stop offset="1" stop-color="#112E51"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#dw)"/>
+  <!-- plate -->
+  <circle cx="64" cy="64" r="33" fill="none" stroke="#ffffff" stroke-width="3" opacity=".3"/>
+  <!-- fork + knife (dining) -->
+  <g fill="#ffffff">
+    <path d="M47 32a3 3 0 0 1 6 0v14a4 4 0 0 0 8 0V32a3 3 0 0 1 6 0v15a11 11 0 0 1-8 10.6V96a4 4 0 0 1-8 0V57.6A11 11 0 0 1 47 47Z"/>
+    <path d="M83 32c7 3 11 13 11 24 0 9-4 15-9 16.5V96a4 4 0 0 1-8 0V32a3 3 0 0 1 6 0Z" opacity=".96"/>
+  </g>
+</svg>

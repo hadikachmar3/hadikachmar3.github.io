@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./index-sZ7gmMX9.js";var n={async getAccounts(){let{data:n}=await t.get(e.accounts.list);return n.items},async getAccountDetails(n){let{data:r}=await t.get(e.accounts.byId(n));return r}},r={getAccounts:n.getAccounts,getAccountDetails:n.getAccountDetails};export{r as t};

@@ -1,0 +1,1 @@
+import{S as e}from"./index-BwQa6ol7.js";var t=e(e=>({snapshot:null,clearSnapshot:()=>e({snapshot:null}),setSnapshot:t=>e({snapshot:t})}));export{t};

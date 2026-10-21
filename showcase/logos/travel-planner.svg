@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Travel Planner logo">
+  <defs>
+    <linearGradient id="g" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#g)"/>
+  <path d="M30 78l68-30-28 26-10 27-9-23-21 0Z" fill="#fff"/>
+  <path d="M58 77l40-29" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+</svg>

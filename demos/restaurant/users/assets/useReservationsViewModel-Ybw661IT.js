@@ -1,0 +1,1 @@
+import{n as e}from"./query-vendor-Cr7E_CWv.js";import{t}from"./reservationRepositoryImpl-BStP0y3r.js";function n(){let n=e({queryKey:[`reservations`],queryFn:()=>t.getReservations()});return{reservations:n.data??[],isLoading:n.isLoading,errorMessage:n.error?.message}}export{n as t};

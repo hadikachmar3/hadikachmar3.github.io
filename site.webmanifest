@@ -1,0 +1,17 @@
+{
+  "name": "Hadi Kachmar Portfolio",
+  "short_name": "Hadi Kachmar",
+  "description": "Portfolio of Hadi Kachmar, software engineer, data scientist, and mobile instructor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060A12",
+  "theme_color": "#2350F0",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

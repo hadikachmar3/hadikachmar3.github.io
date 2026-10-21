@@ -1,0 +1,1 @@
+async function e(e){await new Promise(t=>setTimeout(t,e))}var t={async get(t,n=350){return await e(n),{data:await t()}},async post(t,n=450){return await e(n),{data:await t()}}};export{t};

@@ -1,0 +1,1 @@
+import{t as e}from"./apiClient-r78v13-F.js";async function t(){return(await e.request({path:`/orders`})).data}async function n(t){return(await e.request({path:`/orders/${t}`})).data}async function r(t){return(await e.request({path:`/orders/${t}/tracking`})).data}var i={getOrders:t,getOrderById:n,getOrderTracking:r};export{i as t};

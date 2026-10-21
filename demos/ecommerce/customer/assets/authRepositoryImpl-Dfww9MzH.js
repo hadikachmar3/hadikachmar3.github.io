@@ -1,0 +1,1 @@
+import{r as e,t}from"./apiClient-C44QuZFD.js";var n={login(n){return t.post(e.auth.login,{body:n})},register(n){return t.post(e.auth.register,{body:n})},forgotPassword(n){return t.post(e.auth.forgotPassword,{body:n})},logout(){return t.post(e.auth.logout)}},r={login:n.login,register:n.register,forgotPassword:n.forgotPassword,logout:n.logout};export{r as t};

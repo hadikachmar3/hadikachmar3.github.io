@@ -1,0 +1,1 @@
+import{t as e}from"./productService-DSFe-ZXr.js";var t={getProducts:e.getProducts,getProductById:e.getProductById,createProduct:e.createProduct,updateProduct:e.updateProduct,archiveProduct:e.archiveProduct};export{t};

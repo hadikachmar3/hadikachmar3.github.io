@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Stock Management logo">
+  <defs>
+    <linearGradient id="g" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#334155"/>
+      <stop offset="1" stop-color="#2350f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#g)"/>
+  <path d="M35 43h58v19H35zM35 71h58v19H35z" fill="#fff" opacity=".95"/>
+  <path d="M48 53h18M48 81h18" stroke="#2350f0" stroke-width="6" stroke-linecap="round"/>
+</svg>

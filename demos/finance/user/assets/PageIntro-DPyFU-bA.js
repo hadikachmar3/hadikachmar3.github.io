@@ -1,0 +1,1 @@
+import{_ as e}from"./index-sZ7gmMX9.js";var t=e();function n({title:e,description:n}){return(0,t.jsxs)(`header`,{className:`space-y-1`,children:[(0,t.jsx)(`h1`,{className:`text-2xl font-bold tracking-tight`,children:e}),(0,t.jsx)(`p`,{className:`text-sm text-[var(--text-muted)]`,children:n})]})}export{n as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./useQuery-C3gCA3di.js";import{t}from"./orderRepositoryImpl-CHh06PTi.js";function n(n,r){let i=e({queryKey:[`order-details`,n],queryFn:()=>t.getOrderById(n),enabled:r?.enabled??n.length>0});return{errorMessage:i.error?.message??null,isLoading:i.isLoading,order:i.data??null}}export{n as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./saleService-XpaFuAYc.js";var t={getSales:e.getSales,getSaleById:e.getSaleById,createSale:e.createSale};export{t};

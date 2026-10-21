@@ -1,0 +1,1 @@
+import{_ as e,b as t}from"./index-sZ7gmMX9.js";function n(e,t,n=`en-US`){return new Intl.NumberFormat(n,{style:`currency`,currency:t}).format(e/100)}var r=e();function i({amountMinor:e,currency:i,locale:a}){let o=t(e=>e.locale);return(0,r.jsx)(`span`,{children:n(e,i,a??o)})}export{i as t};

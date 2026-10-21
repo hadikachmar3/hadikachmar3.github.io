@@ -1,0 +1,1 @@
+import{_ as e}from"./index-sZ7gmMX9.js";var t=e();function n({message:e}){return(0,t.jsx)(`p`,{role:`alert`,className:`rounded-xl border border-red-300 bg-red-50 p-4 text-sm text-red-700 dark:border-red-700 dark:bg-red-950/40 dark:text-red-300`,children:e})}export{n as t};

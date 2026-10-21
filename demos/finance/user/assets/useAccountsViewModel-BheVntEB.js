@@ -1,0 +1,1 @@
+import{a as e,i as t}from"./index-sZ7gmMX9.js";import{t as n}from"./accountsRepositoryImpl-yWMLnYc1.js";function r(){let r=e({queryKey:t.accounts.list,queryFn:n.getAccounts});return{accounts:r.data??[],isLoading:r.isLoading,error:r.error}}export{r as t};

@@ -1,0 +1,1 @@
+import{O as e,v as t}from"./index-BwQa6ol7.js";var n=e();function r({className:e,...r}){return(0,n.jsx)(`span`,{className:t(`inline-flex items-center rounded-full border border-[var(--color-border)] bg-[var(--color-panel-soft)] px-3 py-1 text-xs font-medium text-[var(--color-heading)]`,e),...r})}export{r as t};

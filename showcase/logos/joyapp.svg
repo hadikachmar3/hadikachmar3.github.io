@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Joy App logo">
+  <defs>
+    <linearGradient id="joy" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34d399"/>
+      <stop offset=".55" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#joy)"/>
+  <!-- sprouting leaf / calm growth motif -->
+  <path d="M64 96V58" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".95"/>
+  <path d="M64 64c-2-16-14-26-30-26-2 16 10 30 30 30Z" fill="#ffffff" opacity=".95"/>
+  <path d="M64 56c2-14 13-22 28-22 2 14-9 26-28 26Z" fill="#ffffff"/>
+  <circle cx="64" cy="98" r="5" fill="#ffffff"/>
+</svg>

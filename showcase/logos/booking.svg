@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Booking Platform logo">
+  <defs>
+    <linearGradient id="g" x1="18" y1="14" x2="110" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2350f0"/>
+      <stop offset="1" stop-color="#3ac8e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#g)"/>
+  <rect x="30" y="28" width="68" height="76" rx="14" fill="#fff" opacity=".96"/>
+  <path d="M43 44h42M43 61h42M43 78h24" stroke="#2350f0" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="86" cy="84" r="14" fill="#3ac8e4"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="18" fill="url(#hs-gradient)" />
+  <path
+    d="M19 21.5h7v7h12v-7h7v21h-7v-8H26v8h-7v-21Z"
+    fill="#ffffff"
+  />
+  <circle cx="49.5" cy="49.5" r="6.5" fill="#d7d0ff" stroke="#ffffff" stroke-width="2" />
+  <defs>
+    <linearGradient id="hs-gradient" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5f40ff" />
+      <stop offset="1" stop-color="#3dd9ff" />
+    </linearGradient>
+  </defs>
+</svg>

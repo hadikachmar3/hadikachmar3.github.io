@@ -1,0 +1,1 @@
+import{t as e}from"./useQuery-C3gCA3di.js";import{t}from"./categoryRepositoryImpl-D3H0_pUL.js";function n(n){let r=e({queryKey:[`categories`,n],queryFn:()=>t.getCategories(n)});return{categories:r.data??[],isLoading:r.isLoading,errorMessage:r.error?.message??null}}export{n as t};

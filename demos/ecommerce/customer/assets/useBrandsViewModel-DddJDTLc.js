@@ -1,0 +1,1 @@
+import{t as e}from"./useQuery-C3gCA3di.js";import{t}from"./brandRepositoryImpl-D_0ZFqVa.js";function n(n){let r=e({queryKey:[`brands`,n],queryFn:()=>t.getBrands(n)});return{brands:r.data??[],isLoading:r.isLoading,errorMessage:r.error?.message??null}}export{n as t};

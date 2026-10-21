@@ -1,0 +1,1 @@
+import{s as e}from"./index-oh5xHn92.js";function t(){let t=e(e=>e.pushToast);function n(e,n=`info`){t({message:e,kind:n})}return{showToast:n}}export{t};

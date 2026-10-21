@@ -1,0 +1,1 @@
+import{r as e,t}from"./apiClient-C44QuZFD.js";var n={getProductListing(n){return t.get(e.products.listing,{query:n})},getProducts(n){return t.get(e.products.list,{query:n})},getProductBySlug(n){return t.get(e.products.details,{query:{slug:n}})}},r={getProductListing:n.getProductListing,getProducts:n.getProducts,getProductBySlug:n.getProductBySlug};export{r as t};

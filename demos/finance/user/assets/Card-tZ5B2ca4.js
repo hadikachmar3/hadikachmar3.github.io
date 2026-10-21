@@ -1,0 +1,1 @@
+import{_ as e,v as t}from"./index-sZ7gmMX9.js";var n=e();function r({children:e,className:r}){return(0,n.jsx)(`section`,{className:t(`rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-sm`,r),children:e})}export{r as t};

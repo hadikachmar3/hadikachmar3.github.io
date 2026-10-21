@@ -1,0 +1,1 @@
+import{r as e,t}from"./apiClient-C44QuZFD.js";var n={getBrands(n){return t.get(e.brands.list,{query:n})},getBrandBySlug(n){return t.get(e.brands.details,{query:{slug:n}})}},r={getBrandBySlug:n.getBrandBySlug,getBrands:n.getBrands};export{r as t};

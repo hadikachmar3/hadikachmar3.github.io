@@ -1,0 +1,1 @@
+var e={appName:`Inventory POS Stock Management`,businessName:`Your Business`};export{e as t};

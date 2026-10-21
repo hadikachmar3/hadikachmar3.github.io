@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./index-sZ7gmMX9.js";var n={getAnalytics:{async getAnalytics(){let{data:n}=await t.get(e.dashboard.analytics);return n}}.getAnalytics};export{n as t};
