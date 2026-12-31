@@ -1,0 +1,43 @@
+<svg width="640" height="320" viewBox="0 0 640 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nutri-bg" x1="22" y1="20" x2="614" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3FFF8" />
+      <stop offset="1" stop-color="#EEF4FF" />
+    </linearGradient>
+    <linearGradient id="nutri-rag" x1="256" y1="118" x2="390" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3AC8E4" />
+      <stop offset="1" stop-color="#2350F0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="608" height="288" rx="28" fill="url(#nutri-bg)" />
+
+  <rect x="52" y="94" width="158" height="148" rx="20" fill="#FFFFFF" stroke="#D3EADB" />
+  <circle cx="94" cy="132" r="11" fill="#6CCF86" />
+  <rect x="112" y="125" width="76" height="14" rx="7" fill="#DDF3E5" />
+  <circle cx="94" cy="160" r="11" fill="#F4A01B" />
+  <rect x="112" y="153" width="62" height="14" rx="7" fill="#FFE7C3" />
+  <circle cx="94" cy="188" r="11" fill="#3AC8E4" />
+  <rect x="112" y="181" width="88" height="14" rx="7" fill="#DDF4FA" />
+  <text x="84" y="226" fill="#0C111C" font-size="19" font-family="Space Grotesk, sans-serif" font-weight="600">Knowledge</text>
+
+  <rect x="246" y="94" width="166" height="148" rx="20" fill="#FFFFFF" stroke="#D5E1F2" />
+  <rect x="272" y="120" width="114" height="34" rx="12" fill="url(#nutri-rag)" />
+  <text x="306" y="143" fill="#FFFFFF" font-size="16" font-family="Space Grotesk, sans-serif" font-weight="700">RAG</text>
+  <rect x="272" y="164" width="114" height="14" rx="7" fill="#DCE9FF" />
+  <rect x="272" y="186" width="88" height="14" rx="7" fill="#C7DAFF" />
+  <text x="283" y="226" fill="#0C111C" font-size="19" font-family="Space Grotesk, sans-serif" font-weight="600">LLM Core</text>
+
+  <rect x="448" y="94" width="140" height="148" rx="20" fill="#FFFFFF" stroke="#D5E1F2" />
+  <rect x="474" y="122" width="88" height="96" rx="14" fill="#E8F0FF" stroke="#C8D9F8" />
+  <rect x="490" y="140" width="56" height="10" rx="5" fill="#99B8F5" />
+  <rect x="490" y="158" width="42" height="10" rx="5" fill="#C0D4FB" />
+  <rect x="490" y="176" width="56" height="26" rx="8" fill="#6CCF86" />
+  <path d="M500 188L510 197L535 178" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="476" y="226" fill="#0C111C" font-size="19" font-family="Space Grotesk, sans-serif" font-weight="600">Plans</text>
+
+  <path d="M218 168H238" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+  <path d="M420 168H438" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+  <path d="M238 168L228 160M238 168L228 176" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+  <path d="M438 168L428 160M438 168L428 176" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,39 @@
+<svg width="640" height="320" viewBox="0 0 640 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="viz-bg" x1="28" y1="16" x2="610" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F9FF" />
+      <stop offset="1" stop-color="#ECFFF8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="608" height="288" rx="28" fill="url(#viz-bg)" />
+  <rect x="56" y="94" width="160" height="148" rx="20" fill="#FFFFFF" stroke="#D2E4EE" />
+  <rect x="252" y="94" width="160" height="148" rx="20" fill="#FFFFFF" stroke="#D2E4EE" />
+  <rect x="448" y="94" width="136" height="148" rx="20" fill="#FFFFFF" stroke="#D2E4EE" />
+
+  <rect x="84" y="132" width="104" height="10" rx="5" fill="#D8E7FF" />
+  <rect x="84" y="152" width="78" height="10" rx="5" fill="#C6DCF9" />
+  <rect x="84" y="172" width="116" height="10" rx="5" fill="#B8D2F8" />
+  <rect x="84" y="192" width="62" height="10" rx="5" fill="#96BCF2" />
+  <text x="93" y="226" fill="#0C111C" font-size="19" font-family="Space Grotesk, sans-serif" font-weight="600">Prep</text>
+
+  <circle cx="332" cy="136" r="16" fill="#3AC8E4" />
+  <circle cx="302" cy="170" r="12" fill="#82E0F2" />
+  <circle cx="358" cy="170" r="10" fill="#5ACCE6" />
+  <circle cx="322" cy="196" r="9" fill="#2350F0" />
+  <circle cx="350" cy="200" r="7" fill="#3B82F6" />
+  <path d="M302 170L332 136L358 170L322 196L350 200" stroke="#1E4FD5" stroke-width="3.5" stroke-linecap="round" />
+  <text x="284" y="226" fill="#0C111C" font-size="19" font-family="Space Grotesk, sans-serif" font-weight="600">Visuals</text>
+
+  <rect x="474" y="194" width="16" height="22" rx="5" fill="#8CC1F9" />
+  <rect x="496" y="176" width="16" height="40" rx="5" fill="#6AA3F7" />
+  <rect x="518" y="158" width="16" height="58" rx="5" fill="#4985F0" />
+  <rect x="540" y="136" width="16" height="80" rx="5" fill="#2350F0" />
+  <path d="M474 148C492 128 510 132 528 118C540 108 546 102 556 94" stroke="#3AC8E4" stroke-width="4" stroke-linecap="round" />
+  <text x="484" y="226" fill="#0C111C" font-size="19" font-family="Space Grotesk, sans-serif" font-weight="600">Story</text>
+
+  <path d="M224 168H244" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+  <path d="M420 168H440" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+  <path d="M244 168L234 160M244 168L234 176" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+  <path d="M440 168L430 160M440 168L430 176" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+</svg>
